@@ -1,0 +1,116 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Permissions-Policy = "microphone=*, camera=*, geolocation=*"
+
+[[redirects]]
+  from = "/api/chat"
+  to = "/.netlify/functions/chat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/transcribe"
+  to = "/.netlify/functions/transcribe"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/tts"
+  to = "/.netlify/functions/tts"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/generate-image"
+  to = "/.netlify/functions/generate-image"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/health"
+  to = "/.netlify/functions/health"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/memory"
+  to = "/.netlify/functions/memory"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/generate-file"
+  to = "/.netlify/functions/generate-file"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/parse-document"
+  to = "/.netlify/functions/parse-document"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/geocode"
+  to = "/.netlify/functions/geocode"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/reverse-geocode"
+  to = "/.netlify/functions/reverse-geocode"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/nearby"
+  to = "/.netlify/functions/nearby"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/route"
+  to = "/.netlify/functions/route"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/search"
+  to = "/.netlify/functions/search"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/image-credits"
+  to = "/.netlify/functions/image-credits"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/live-voice-capabilities"
+  to = "/.netlify/functions/live-voice-capabilities"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

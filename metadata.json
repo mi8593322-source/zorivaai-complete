@@ -1,0 +1,7 @@
+{
+  "name": "ZORIVA AI",
+  "author": "Muhammad Irshad",
+  "description": "Multilingual AI conversational assistant created by Muhammad Irshad and powered by Google Gemini with fluent support for Urdu, English, Arabic, and global languages.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
